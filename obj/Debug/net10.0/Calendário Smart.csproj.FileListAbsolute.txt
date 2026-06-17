@@ -1,0 +1,14 @@
+C:\Users\giord\OneDrive\Desktop\Calendário Smart\bin\Debug\net10.0\Calendário Smart.exe
+C:\Users\giord\OneDrive\Desktop\Calendário Smart\bin\Debug\net10.0\Calendário Smart.deps.json
+C:\Users\giord\OneDrive\Desktop\Calendário Smart\bin\Debug\net10.0\Calendário Smart.runtimeconfig.json
+C:\Users\giord\OneDrive\Desktop\Calendário Smart\bin\Debug\net10.0\Calendário Smart.dll
+C:\Users\giord\OneDrive\Desktop\Calendário Smart\bin\Debug\net10.0\Calendário Smart.pdb
+C:\Users\giord\OneDrive\Desktop\Calendário Smart\obj\Debug\net10.0\Calendário Smart.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\giord\OneDrive\Desktop\Calendário Smart\obj\Debug\net10.0\Calendário Smart.AssemblyInfoInputs.cache
+C:\Users\giord\OneDrive\Desktop\Calendário Smart\obj\Debug\net10.0\Calendário Smart.AssemblyInfo.cs
+C:\Users\giord\OneDrive\Desktop\Calendário Smart\obj\Debug\net10.0\Calendário Smart.csproj.CoreCompileInputs.cache
+C:\Users\giord\OneDrive\Desktop\Calendário Smart\obj\Debug\net10.0\Calendário Smart.dll
+C:\Users\giord\OneDrive\Desktop\Calendário Smart\obj\Debug\net10.0\refint\Calendário Smart.dll
+C:\Users\giord\OneDrive\Desktop\Calendário Smart\obj\Debug\net10.0\Calendário Smart.pdb
+C:\Users\giord\OneDrive\Desktop\Calendário Smart\obj\Debug\net10.0\Calendário Smart.genruntimeconfig.cache
+C:\Users\giord\OneDrive\Desktop\Calendário Smart\obj\Debug\net10.0\ref\Calendário Smart.dll
